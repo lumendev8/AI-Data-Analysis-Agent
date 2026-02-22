@@ -30,7 +30,7 @@ An AI data analysis Agent built using the Agno Agent framework and Openai's gpt-
 1. **Setup Environment**
    ```bash
    # Clone the repository
-   git clone https://github.com/Hasan8123/AI-Data-Analysis-Agent.git
+   (https://github.com/lumendev8/AI-Data-Analysis-Agent.git)
    cd AI-Data-Analysis-Agent
 
    # Install dependencies
